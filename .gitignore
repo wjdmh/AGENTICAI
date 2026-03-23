@@ -1,0 +1,49 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# IDE
+.vscode/
+
+# Project specific - Archive and backup
+_archive/
+.claude/
+ms-word/
+copilot/
+scripts/
+content/
+강의자료/
+lecture_orgin/
+contents.md
+context.md
+copilot.md
+todo.md
+checklists/
+schema/
+CLAUDE.md
+
+# Logs (output과 logs 폴더의 실제 로그 파일만 제외)
+logs/*.log
+output/*.log
+practice/chapter*/logs/
+
+# 개인 메모나 임시 파일
+*_tmp.*
+*.hwpx
+
+# 별도 프로젝트
+age-of-war-3d/
+github.md
+*.log
+
+# Build & Node
+**/node_modules/
+**/dist/
+**/.next/
+**/build/
