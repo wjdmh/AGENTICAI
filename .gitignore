@@ -33,6 +33,12 @@ logs/*.log
 output/*.log
 practice/chapter*/logs/
 
+# 데이터베이스 및 바이너리 파일
+*.sqlite3
+*.db
+*.bin
+chroma_db/
+
 # 개인 메모나 임시 파일
 *_tmp.*
 *.hwpx
